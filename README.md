@@ -197,9 +197,8 @@ This ensures the repository only contains source code and configuration — anyo
 
 ---
 
-## 👤 Cleonide Dushime
+## 👤 Liza Ires Karla
 
-Cleonide Dushime  — **Spring Framework Apps** 
-Student ID: 70871, Task 1
-
+  — **Spring Framework Apps** 
+Liza Ires Karla, I:70230
 
